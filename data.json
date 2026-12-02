@@ -115,7 +115,7 @@
       "Single-cell multi-omics",
       "Spatial genomics"
     ],
-    "status": "Under revision",
+    "status": "Accepted in principle",
     "year": "2026",
     "citation": "Hwang K, et al.",
     "journalText": "Manuscript under revision",
@@ -136,17 +136,17 @@
   "trajectoryHeadline": "Research training across Samsung Medical Center, UNC Lineberger, and City of Hope.",
   "trajectory": [
     {
-      "when": "Aug 2026 — Present",
+      "when": "Aug 2026 - Present",
       "title": "City of Hope · Irell & Manella Graduate School of Biological Sciences",
       "text": "PhD Student, Biological Sciences · Graduate Student Researcher, Beckman Research Institute · Advisor: William Y. Kim, M.D."
     },
     {
-      "when": "Apr 2024 — Jun 2026",
+      "when": "Apr 2024 - Jun 2026",
       "title": "UNC Lineberger Comprehensive Cancer Center",
       "text": "Visiting Scholar · Advisor: William Y. Kim, M.D. · Longitudinal single-cell multi-omics, TCR analysis, and spatial profiling of immunotherapy-treated metastatic renal cell carcinoma."
     },
     {
-      "when": "Mar 2023 — Jul 2026",
+      "when": "Mar 2023 - Jul 2026",
       "title": "SAIHST, Sungkyunkwan University at Samsung Medical Center",
       "text": "Integrated M.S.-Ph.D. training in Health Sciences and Technology with emphasis on translational genomics and clinical cohort analysis."
     },
@@ -206,13 +206,9 @@
   },
   "resourcesIntro": "Computational workflows spanning single-cell, spatial, genomic, and clinical analysis.",
   "toolkit": [
-    "Single-cell RNA-seq: Seurat, Monocle3, CellChat, inferCNV, DoubletFinder",
-    "Single-cell TCR/BCR: scRepertoire, clonotype tracking",
-    "Spatial transcriptomics: 10x Visium, Xenium, Xenium Explorer",
-    "Bulk RNA-seq: DESeq2, survival analysis",
-    "Whole-exome sequencing: vcf2maf, VEP, maftools",
-    "RNA velocity: Velocyto, scVelo",
-    "Demultiplexing: Demuxlet, Souporcell",
+    "Single-cell RNA-seq",
+    "Single-cell TCR/BCR",
+    "Spatial transcriptomics",
     "Programming: R, Python, Linux, Docker"
   ],
   "interests": [
